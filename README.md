@@ -1,4 +1,4 @@
-# Financial Tracking System
+# PledgeVault
 
 A comprehensive web application for managing donations, expenses, projects, and donors for non-profit organizations. Built with Next.js (frontend) and Node.js/Express (backend) with PostgreSQL database.
 
